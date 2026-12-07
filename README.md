@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![make.fun rank](https://make.fun/badge/tiny-checkers-01-run-20261201/tespenz-dev/checkers-engine-4kb/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![make.fun reward](https://make.fun/badge/tiny-checkers-01-run-20261201/tespenz-dev/checkers-engine-4kb/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+
 # Tiny Checkers Engine (4 KB)
 
 A checkers (English draughts) engine in a single Python file of at most
